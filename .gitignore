@@ -1,0 +1,49 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Hugging Face and downloaded datasets
+.cache/
+**/.cache/
+PackDet/data/images/
+PackDet/data/labels/
+PackDet/sample/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Training outputs
+runs/
+**/runs/
+wandb/
+
+# Temporary and cache files
+*.log
+*.tmp
+*.temp
+
+# Python environments and tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+0
